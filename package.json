@@ -1,0 +1,54 @@
+{
+  "name": "@local/anki-workbench",
+  "version": "0.6.0",
+  "description": "DSH 插件：把准备好的笔记批量写入 Anki，可撤销批次，并配置 AnkiConnect、语音与 OCR。",
+  "license": "MIT",
+  "author": "Cleverrobot996",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "anki",
+    "flashcards"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cleverrobot996/dsh-anki-workbench.git"
+  },
+  "homepage": "https://github.com/Cleverrobot996/dsh-anki-workbench#readme",
+  "bugs": {
+    "url": "https://github.com/Cleverrobot996/dsh-anki-workbench/issues"
+  },
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "lib/",
+    "locale/",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

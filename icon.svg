@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ANKI 工作台">
+  <defs>
+    <linearGradient id="anki-workbench-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#0EA5A4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#anki-workbench-bg)"/>
+  <g transform="rotate(-9 32 28)">
+    <rect x="12" y="15" width="34" height="24" rx="5" fill="#FFFFFF" opacity="0.42"/>
+  </g>
+  <rect x="18" y="23" width="35" height="25" rx="5.5" fill="#FFFFFF"/>
+  <path d="M25 36.5h11" stroke="#4F46E5" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M25 31h17" stroke="#0EA5A4" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="49" cy="16.5" r="4.6" fill="#FDE68A"/>
+</svg>

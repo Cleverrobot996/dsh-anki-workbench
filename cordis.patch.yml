@@ -1,0 +1,7 @@
+# ANKI 工作台 bundle patch.
+# Installed profiles apply this row to the host composition; the bundle itself
+# is the package, so no other rows are needed.
+- insert:
+    - id: anki-workbench
+      name: '@local/anki-workbench'
+      config: {}

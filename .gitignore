@@ -1,0 +1,7 @@
+node_modules/
+.tmp/
+*.log
+docs/plans/
+docs/superpowers/
+docs/ui-preview-*.png
+docs/README-0.6.md
